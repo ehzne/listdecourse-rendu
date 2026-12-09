@@ -16,7 +16,7 @@ itemForm.addEventListener("submit", function (event) {
     li.textContent = itemInput.value;
     ul.appendChild(li);
     itemInput.value = "";
-    updateCount();
+    // updateCount();
 });
 
 //  const inputvalue = document.querySelector("#item-input");
